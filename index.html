@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Daily Harmony Journal</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>Harmony in Code & Beats</h1>
+    <input type="date" id="datePicker">
+  </header>
+
+  <!-- SONG -->
+  <section class="card">
+    <h2>🎵 Song of the Day</h2>
+    <input id="songTitle" placeholder="Song title">
+    <input id="songArtist" placeholder="Artist">
+  </section>
+
+  <!-- QUOTE -->
+  <section class="card">
+    <h2>💬 Quote of the Day</h2>
+    <textarea id="quoteText" placeholder="Write a quote..."></textarea>
+    <input id="quoteAuthor" placeholder="Author">
+  </section>
+
+  <!-- JOURNAL -->
+  <section class="card">
+    <h2>🧠 Personal Thoughts</h2>
+    <textarea id="journalText" class="big" placeholder="Pour your thoughts here..."></textarea>
+  </section>
+
+  <!-- TODO -->
+  <section class="card">
+    <h2>✅ To-Do List</h2>
+    <div class="row">
+      <input id="todoInput" placeholder="New task">
+      <button onclick="addTodo()">Add</button>
+    </div>
+    <ul id="todoList"></ul>
+  </section>
+
+  <!-- TIMELINE -->
+  <section class="card">
+    <h2>🕰️ Timeline</h2>
+    <div class="row">
+      <input id="timeInput" type="time">
+      <input id="eventInput" placeholder="Event">
+      <button onclick="addEvent()">Add</button>
+    </div>
+    <ul id="timeline"></ul>
+  </section>
+
+  <!-- HABITS -->
+  <section class="card">
+    <h2>🔁 Habits</h2>
+    <label><input type="checkbox" id="habitWorkout"> Workout</label>
+    <label><input type="checkbox" id="habitRead"> Reading</label>
+    <label><input type="checkbox" id="habitMeditate"> Meditation</label>
+  </section>
+
+  <!-- SAVE -->
+  <button id="saveBtn">💾 Save Day</button>
+
+  <footer>
+    Made with Love & Rhythm 🎶
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
